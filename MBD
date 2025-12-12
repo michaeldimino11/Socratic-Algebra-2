@@ -1,6 +1,17 @@
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/michaeldimino11/socratic-tutor-frontend.git
-git push -u origin main
+socratic-tutor/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── TeacherDashboard.jsx
+│   │   ├── TutorUI.jsx
+│   │   └── api.js
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+├── api/
+│   └── chat.js      ← Vercel serverless function for ChatGPT
+│
+├── vercel.json
+└── README.md
